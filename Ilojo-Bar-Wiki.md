@@ -71,7 +71,14 @@ Later that day we had another meeting with Femke in which we, and the others, sh
 ## Sprint 3️⃣
 
 ### **Tuesday 07/06/2022**
+We worked from home and I did some design stuff
+
 ### **Wednesday 08/06/2022**
+We had two reviews today: Code review and Design review. 
+From this feedback we created a lot of issues and already improved on the design immediately 
+
+![image](https://user-images.githubusercontent.com/99165909/172622010-dfc6ccf2-b249-4d53-b892-46d6c639c8fb.png)
+
 ### **Thursday 09/06/2022**
 ### **Friday 10/06/2022**
 
