@@ -38,6 +38,10 @@ We decided we want to combine the two concepts: The AR and 3D function of the fi
 
 
 ## Sprint 2️⃣
+### **Monday 30/05/2022**
+### **Tuesday 31/05/2022**
+### **Wednesday 01/05/2022**
+### **Thursday 02/05/2022**
 [Fiverr Brief.pdf](https://github.com/ppijn/ilojobar/files/8861293/Fiverr.Brief.pdf)
 ## Sprint 3️⃣
 ## Sprint 4️⃣
