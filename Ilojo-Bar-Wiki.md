@@ -30,8 +30,8 @@ Julian and I created the debrief:
 **Wednesday 25/05/2022**
 
 We also started to create a few first sketches and brainstormed on ideas.
-![image](https://user-images.githubusercontent.com/99165909/172615047-157238d2-4fcf-423e-b477-138ab9f7ce34.png)
-![image](https://user-images.githubusercontent.com/99165909/172615079-e6329d7a-824b-4ce4-af16-a358aaf726a9.png)
+![image](https://user-images.githubusercontent.com/99165909/172617399-6d9b7972-09c6-45fd-96f6-00b4a9c054ff.png)
+
 
 We decided we want to combine the two concepts: The AR and 3D function of the first concept and the barman idea of the second concept. We wanted to do it a little bit different then what the other groups were doing. Femke herself had an idea of having the stories be told throughout the windows, so the first thought was of course to do that. But we decided to chose the barman since it was more original and we preferred that idea much more. 
 
