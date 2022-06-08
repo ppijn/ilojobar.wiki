@@ -38,11 +38,34 @@ We decided we want to combine the two concepts: The AR and 3D function of the fi
 
 
 ## Sprint 2️⃣
+
 ### **Monday 30/05/2022**
-### **Tuesday 31/05/2022**
-### **Wednesday 01/06/2022**
-### **Thursday 02/06/2022**
+
+We wanted to create a 3d version of the building, but since this takes quite a lot of time and effort to not only learn Blender but also create the model, we decided to go to Fiverr and pay someone to make the 3D building for us. I went looking through Fiverr and found the perfect person. She created low poly versions of buildings and I asked her if she was interested. And she was! I created a brief for her and she finished it within 2 days.
 [Fiverr Brief.pdf](https://github.com/ppijn/ilojobar/files/8861293/Fiverr.Brief.pdf)
+
+
+### **Tuesday 31/05/2022**
+While waiting for the model we were testing and trying a lot with `three.js` since this was something we had zero experience with. And before we implemented the model it was good to know how three.js works to see if we could fix it and afterwards easily change the files so that the model would be there instantly.  
+
+
+### **Wednesday 01/06/2022**
+Still testing with three.js
+While Julian was continuing with the testing, I created the barman illustration in figma
+![image](https://user-images.githubusercontent.com/99165909/172620783-b6a0854b-430b-4839-bd8c-9941789a426a.png)
+
+
+### **Thursday 02/06/2022**
+Created a parallax effect on the bar so it moves smoothly with your cursor and put it in the website.
+
+
+### **Friday 03/06/2022**
+On Friday we combined the two pages with each other. The home page included the 3d model which we finally were able to implement and also a 2d fallback version. When you click on the building you get redirected to the bar. 
+
+Later that day we had another meeting with Femke in which we, and the others, showed our prototypes so far and she gave us some feedback. She was very enthusiastic and gave us the thumbs up to continue. We of course have a long way to go and are definitely going to do a lot in the next sprint
+![image](https://user-images.githubusercontent.com/99165909/172618865-9867d3db-079c-438a-a1be-eea2619939a9.png)
+
+
 
 
 ## Sprint 3️⃣
