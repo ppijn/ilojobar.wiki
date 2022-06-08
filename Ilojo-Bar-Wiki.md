@@ -25,6 +25,7 @@ She told us we were going to receive more documents about the Ilojo bar, Like dr
 
 On the Tuesday we had to create a debriefing for the project.
 Julian and I created the debrief:
+
 [Debriefing Ilojo Bar - Julian en Pepijn.pdf](https://github.com/ppijn/ilojobar/files/8861292/Debriefing.Ilojo.Bar.-.Julian.en.Pepijn.pdf)
 
 **Wednesday 25/05/2022**
