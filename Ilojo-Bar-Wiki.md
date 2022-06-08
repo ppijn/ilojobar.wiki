@@ -10,7 +10,7 @@
 ## Product Biography 📚
 ### Sprint 1️⃣
 
-**Monday 23/05**
+**Monday 23/05/2022**
 
 First meeting with Femke van der Zeijl, Legacy
 assigned contact person (Sophie)
@@ -20,18 +20,18 @@ She told us we were going to receive more documents about the Ilojo bar, Like dr
 [Ilojo-bar-measurements.pdf](https://github.com/ppijn/ilojobar/files/8861402/Ilojo-bar-measurements.pdf)
 
 
-
-**Tuesday 24/05**
+**Tuesday 24/05/2022**
 
 On the Tuesday we had to create a debriefing for the project.
 Julian and I created the debrief:
 [Debriefing Ilojo Bar - Julian en Pepijn.pdf](https://github.com/ppijn/ilojobar/files/8861292/Debriefing.Ilojo.Bar.-.Julian.en.Pepijn.pdf)
 
-**Wednesday 25/05**
+**Wednesday 25/05/2022**
 
 We also started to create a few first sketches and brainstormed on ideas.
 ![image](https://user-images.githubusercontent.com/99165909/172615047-157238d2-4fcf-423e-b477-138ab9f7ce34.png)
 ![image](https://user-images.githubusercontent.com/99165909/172615079-e6329d7a-824b-4ce4-af16-a358aaf726a9.png)
+We decided we want to combine the two concepts 
 
 
 ### Sprint 2️⃣
