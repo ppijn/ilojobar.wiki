@@ -1,13 +1,13 @@
 # Welcome to the ilojobar wiki!
 
-## Design rationale
+## Design rationale 🖌
 [Debriefing Ilojo Bar - Julian en Pepijn.pdf](https://github.com/ppijn/ilojobar/files/8861292/Debriefing.Ilojo.Bar.-.Julian.en.Pepijn.pdf)
 
-## Product Biography
-### Sprint 1
+## Product Biography 📚
+### Sprint 1️⃣
 [Fiverr Brief.pdf](https://github.com/ppijn/ilojobar/files/8861293/Fiverr.Brief.pdf)
-### Sprint 2
-### Sprint 3
-### Sprint 4
+### Sprint 2️⃣
+### Sprint 3️⃣
+### Sprint 4️⃣
 
 
