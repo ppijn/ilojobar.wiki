@@ -80,6 +80,10 @@ From this feedback we created a lot of issues and already improved on the design
 ![image](https://user-images.githubusercontent.com/99165909/172622010-dfc6ccf2-b249-4d53-b892-46d6c639c8fb.png)
 
 ### **Thursday 09/06/2022**
+
+Today I made a few more designs for both the homepage and the story page. This will be shown tomorrow during the 3rd meeting with Femke. I will discuss what she likes with her and what to change. She wanted environment during the last session so that's what we added but what she thinks of it will be discussed tomorrow.
+![image](https://user-images.githubusercontent.com/99165909/172842059-0ca5e0b5-bf5a-4c29-aca2-d53ebb6c997a.png)
+
 ### **Friday 10/06/2022**
 
 
