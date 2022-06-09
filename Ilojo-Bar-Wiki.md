@@ -14,7 +14,7 @@
 
 * A lot of research into the building and the culture they had back then.
 * First meeting with Femke van der Zeijl, Legacy
-* assigned contact person (Sophie)
+* Assigned contact person (Sophie)
 * We were given more information after a few rounds of questions. 
 * She told us we were going to receive more documents about the Ilojo bar, Like drawings of the building and the magazine with text
 
