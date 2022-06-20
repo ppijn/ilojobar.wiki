@@ -8,7 +8,8 @@
 [Ilojo-bar-measurements.pdf](https://github.com/ppijn/ilojobar/files/8861402/Ilojo-bar-measurements.pdf)
 
 # Product Biography 📚
-## Sprint 1️⃣
+<details>
+<summary>Sprint 1️⃣</summary>
 
 ### **Monday 23/05/2022**
 
@@ -35,9 +36,11 @@ We also started to create a few first sketches and brainstormed on ideas.
 
 
 We decided we want to combine the two concepts: The AR and 3D function of the first concept and the barman idea of the second concept. We wanted to do it a little bit different then what the other groups were doing. Femke herself had an idea of having the stories be told throughout the windows, so the first thought was of course to do that. But we decided to chose the barman since it was more original and we preferred that idea much more. 
+</details>
 
 
-## Sprint 2️⃣
+<details>
+<summary>Sprint 2️⃣</summary>
 
 ### **Monday 30/05/2022**
 
@@ -65,10 +68,10 @@ On Friday we combined the two pages with each other. The home page included the 
 Later that day we had another meeting with Femke in which we, and the others, showed our prototypes so far and she gave us some feedback. She was very enthusiastic and gave us the thumbs up to continue. We of course have a long way to go and are definitely going to do a lot in the next sprint
 ![image](https://user-images.githubusercontent.com/99165909/172618865-9867d3db-079c-438a-a1be-eea2619939a9.png)
 
+</details>
 
-
-
-## Sprint 3️⃣
+<details>
+<summary>Sprint 3️⃣</summary>
 
 ### **Tuesday 07/06/2022**
 We worked from home and I did some design stuff
@@ -88,8 +91,10 @@ Today I made a few more designs for both the homepage and the story page. This w
 ### **Friday 10/06/2022**
 
 We were supposed to have a meeting with Femke but sadly she couldn't be there (Due to the differences in the Nigerian time and Dutch time)
+</details>
 
-## Sprint 4️⃣
+<details>
+<summary>Sprint 4️⃣</summary>
 
 ### **Monday 13/06/2022**
 
@@ -110,9 +115,10 @@ Today we had the code review and it went pretty good. I had some issues with the
 
 Implemented the new bar designs and finalized it togehter wth the stories, we finally got the hang of pushing and pulling and merging branches. 
 
+</details>
 
-
-
-## Sprint 5️⃣
+<details>
+<summary>Sprint 5️⃣</summary>
+</details>
 
 
