@@ -93,18 +93,24 @@ We were supposed to have a meeting with Femke but sadly she couldn't be there (D
 
 ### **Monday 13/06/2022**
 
+Due to the missed meeting with Femke on the friday before, the meeting was replaced to the monday. The meeting went very good, we discussed our new design and she really liked it. There were some points that I wanted her opinion on and she gave it very clearly, the colors of the sign are going to be the original colors that the sign had in real life. 
+
+![image](https://user-images.githubusercontent.com/99165909/174555410-6a9e02d7-7b3d-4583-83ee-fd8068199a15.png)
+
 
 ### **Tuesday 14/06/2022**
 
+Today I started our coding of the new design. Meanwhile, Julian was finalizing the stories and we combined our codes. It was a very productive day and we got done a lot. We still have some work to do but we definitely are on the right track. Tomorrow and Thursday we have some reviews on both the coding and the design.
 
 ### **Wednesday 15/06/2022**
 
+Today we had the code review and it went pretty good. I had some issues with the code and couldn't figure it out so the code review was actually pretty useful. The teacher looked at it and helped me a bit and together we figured it out. For some reason it didn't work because of the `z-index` that we put on an `a`.
 
 ### **Thursday 16/06/2022**
 
+Implemented the new bar designs and finalized it togehter wth the stories, we finally got the hang of pushing and pulling and merging branches. 
 
-### **Friday 17/06/2022**
- 
+
 
 
 ## Sprint 5️⃣
