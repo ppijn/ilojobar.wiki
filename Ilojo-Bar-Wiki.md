@@ -87,8 +87,26 @@ Today I made a few more designs for both the homepage and the story page. This w
 
 ### **Friday 10/06/2022**
 
+We were supposed to have a meeting with Femke but sadly she couldn't be there (Due to the differences in the Nigerian time and Dutch time)
 
 ## Sprint 4️⃣
+
+### **Monday 13/06/2022**
+
+
+### **Tuesday 14/06/2022**
+
+
+### **Wednesday 15/06/2022**
+
+
+### **Thursday 16/06/2022**
+
+
+### **Friday 17/06/2022**
+ 
+
+
 ## Sprint 5️⃣
 
 
